@@ -1,0 +1,63 @@
+{ config, pkgs, ... }:
+{
+    imports = [ ../../homeManagerModules ];
+
+    home.username = "exalone";
+    home.homeDirectory = "/home/exalone";
+    home.stateVersion = "25.11";
+    catppuccin.enable = true;
+    catppuccin.flavor = "mocha";
+    programs.git = {
+	enable = true;
+	settings.user.name = "exalone-dev";
+	settings.user.email = "362835983+exalone-dev@users.noreply.github.com";
+    };
+    programs.zsh = {
+        enable = true;
+        profileExtra = ''
+            if [ -z "$WAYLAND_DISPLAY" ] && [ "$XDG_VTNR" = 1 ]; then
+                exec mango
+            fi
+        '';
+    };
+    programs.yazi.enable = true;
+
+    modules.foot.enable = true;
+    catppuccin.foot.enable = false;
+
+    home.file.".config/nvim".source = ../../config/nvim;
+
+    programs.firefox = {
+	enable = true;
+        profiles.default = {
+            name = "default";
+	    extensions.force = true;
+        };
+    };
+
+    home.packages = with pkgs; [
+	rofi
+	(writeShellApplication {
+	    name = "ns";
+	    runtimeInputs = with pkgs; [
+		fzf
+		    nix-search-tv
+	    ];
+	    text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
+	})
+	neovim
+	waybar
+	fastfetch
+	btop
+	spotify
+	ripgrep
+	swaybg
+	wl-clipboard
+	grim
+	slurp
+	wmenu
+	wget
+	tree
+    ];
+}
+
