@@ -27,6 +27,7 @@
 			    backupFileExtension = "backup";
 			    sharedModules = [ 
 				catppuccin.homeModules.catppuccin 
+				mangowc.hmModules.mango
 			    ];
 
 			};

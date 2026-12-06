@@ -23,6 +23,7 @@
     programs.yazi.enable = true;
 
     modules.foot.enable = true;
+    modules.mango.enable = true;
     catppuccin.foot.enable = false;
 
     home.file.".config/nvim".source = ../../config/nvim;
