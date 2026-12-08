@@ -24,6 +24,7 @@
 
     modules.foot.enable = true;
     modules.mango.enable = true;
+    moduels.tmux.enable = true;
     catppuccin.foot.enable = false;
 
     home.file.".config/nvim".source = ../../config/nvim;

@@ -1,4 +1,4 @@
 { ... }:
 {
-    imports = [ ./foot.nix ./mango.nix ];
+    imports = [ ./foot.nix ./mango.nix ./tmux.nix ];
 }
