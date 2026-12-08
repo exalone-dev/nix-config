@@ -7,11 +7,15 @@
 	    url = "github:nix-community/home-manager";
 	    inputs.nixpkgs.follows = "nixpkgs";
 	};
+	nix-darwin = {
+	    url = "github:nix-darwin/nix-darwin/master";
+	    inputs.nixpkgs.follows = "nixpkgs";
+	};
 	catppuccin.url = "github:catppuccin/nix";
 	mangowc.url = "github:DreamMaoMao/mangowc";
     };
 
-    outputs = { self, nixpkgs, home-manager, catppuccin, mangowc, ... }: {
+    outputs = { self, nixpkgs, home-manager, nix-darwin, catppuccin, mangowc, ... }: {
 	nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
 	    system = "x86_64-linux";
 	    modules = [
@@ -33,6 +37,21 @@
 			};
 		    }
 	    ];    
+	};
+
+	darwinConfigurations.macbook = nix-darwin.lib.darwinSystem {
+	    modules = [
+		./hosts/macbook/configuration.nix
+		home-manager.darwinModules.home-manager
+		{
+		    home-manager = {
+			useGlobalPkgs = true;
+			useUserPackages = true;
+			users.exalone = import ./hosts/macbook/home.nix;
+			backupFileExtension = "backup";
+		    };
+		}
+	    ];
 	};
     };
 }
