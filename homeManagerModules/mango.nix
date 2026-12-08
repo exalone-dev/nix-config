@@ -77,6 +77,8 @@
                 cursor_size=24
                 drag_tile_to_tile=1
 
+		cursor_hide_on_keypress=1
+
                 repeat_rate=25
                 repeat_delay=600
                 xkb_rules_layout=us
