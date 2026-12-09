@@ -23,6 +23,7 @@
 	    font-size = 13;
 	    theme = "TokyoNight Moon";
 	    background-opacity = 0.9;
+	    macos-titlebar-style = "hidden";
 	};
     };
 
