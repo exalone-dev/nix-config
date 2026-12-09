@@ -16,6 +16,8 @@
 
     system.stateVersion = 6;
 
+    modules.aerospace.enable = true;
+
     system.defaults.dock = {
 	autohide = true;
 	show-recents = false;
