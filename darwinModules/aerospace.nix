@@ -45,5 +45,13 @@
 		};
 	    };
 	};
+
+	services.jankyborders = {
+	    enable = true;
+	    active_color = "0xff82aaff";
+	    inactive_color = "0xff444a73";
+	    width = 5.0;
+	    hidpi = true;
+	};
     };
 }
