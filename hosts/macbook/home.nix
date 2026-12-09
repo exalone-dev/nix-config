@@ -22,6 +22,13 @@
 	    font-family = "JetBrainsMono Nerd Font";
 	    font-size = 13;
 	    theme = "TokyoNight Moon";
+	    background-opacity = 0.9;
 	};
+    };
+
+    programs.git = {
+	enable = true;
+	settings.user.name = "exalone-dev";
+	settings.user.email = "362835983+exalone-dev@users.noreply.github.com";
     };
 }
