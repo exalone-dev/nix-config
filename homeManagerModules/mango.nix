@@ -95,8 +95,7 @@
                 scratchpad_width_ratio=0.8
                 scratchpad_height_ratio=0.9
 
-
-
+		xkb_rules_options=caps:escape
 
                 bind=SUPER+SHIFT,r,reload_config
 
