@@ -25,6 +25,7 @@
     modules.foot.enable = true;
     modules.mango.enable = true;
     modules.tmux.enable = true;
+    modules.tmux-sessionizer.enable = true;
     catppuccin.foot.enable = false;
     catppuccin.tmux.enable = false;
 
