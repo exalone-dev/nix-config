@@ -38,6 +38,10 @@
         };
     };
 
+    programs.fzf = {
+	enable = true;
+    };
+
     home.packages = with pkgs; [
 	rofi
 	(writeShellApplication {
