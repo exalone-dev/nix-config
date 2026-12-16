@@ -199,7 +199,7 @@
         '';
 
         autostart_sh = ''
-            waybar -c ~/.config/waybar/config.jsonc -s ~/.config/waybar/style.css >/dev/null 2>&1 &
+            streambar >/dev/null 2>&1 &
             swaybg -i ~/Downloads/arcueid_moon.png >/dev/null 2>&1 &
         '';
         };

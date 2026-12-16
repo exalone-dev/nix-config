@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, streambar, ... }:
 {
     imports = [ ../../homeManagerModules ];
 
@@ -66,6 +66,7 @@
 	wmenu
 	wget
 	tree
+	streambar
     ];
 }
 

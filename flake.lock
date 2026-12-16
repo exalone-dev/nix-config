@@ -183,7 +183,8 @@
         "home-manager": "home-manager",
         "mangowc": "mangowc",
         "nix-darwin": "nix-darwin",
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_3",
+        "streambar": "streambar"
       }
     },
     "scenefx": {
@@ -207,6 +208,27 @@
         "owner": "wlrfx",
         "repo": "scenefx",
         "type": "github"
+      }
+    },
+    "streambar": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797387306,
+        "narHash": "sha256-aVqslXcKiNmZXRicvmhbYj9HdHH+B7xBwkQJqpRyCuQ=",
+        "ref": "refs/heads/main",
+        "rev": "fc5fc5a96734670100c1d4ba2294c97a1e097ec5",
+        "revCount": 29,
+        "type": "git",
+        "url": "file:///home/exalone/Projects/streambar"
+      },
+      "original": {
+        "rev": "fc5fc5a96734670100c1d4ba2294c97a1e097ec5",
+        "type": "git",
+        "url": "file:///home/exalone/Projects/streambar"
       }
     },
     "systems": {
