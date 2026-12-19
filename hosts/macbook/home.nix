@@ -10,6 +10,7 @@
 
     home.file.".config/nvim".source = ../../config/nvim;
     home.packages = with pkgs; [
+	tree-sitter
 	neovim
 	ripgrep
 	clang

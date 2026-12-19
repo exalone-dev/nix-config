@@ -54,6 +54,8 @@
 	    text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
 	})
 	neovim
+	tree-sitter
+	clang
 	waybar
 	fastfetch
 	btop
