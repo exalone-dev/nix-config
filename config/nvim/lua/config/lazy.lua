@@ -19,5 +19,6 @@ require("lazy").setup({
     -- import your plugins
     { import = "plugins" },
   },
-  change_detections = { notify = false },
+  change_detection = { notify = false },
+  lockfile = vim.fn.expand("~/nixos-dotfiles/config/nvim/lazy-lock.json");
 })
