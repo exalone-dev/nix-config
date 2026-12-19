@@ -56,6 +56,7 @@
 	neovim
 	tree-sitter
 	clang
+	clang-tools
 	waybar
 	fastfetch
 	btop
