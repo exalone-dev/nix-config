@@ -196,6 +196,8 @@
 
 
                 tag_rule=id:*,layout_name:dwindle
+
+				monitor_rule=name:DP-3,width:2560,height:1440,refresh:180
         '';
 
         autostart_sh = ''
