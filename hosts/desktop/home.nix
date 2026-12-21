@@ -40,36 +40,35 @@
     };
 
     programs.fzf = {
-	enable = true;
+		enable = true;
     };
 
     home.packages = with pkgs; [
-	rofi
-	(writeShellApplication {
-	    name = "ns";
-	    runtimeInputs = with pkgs; [
-		fzf
-		    nix-search-tv
-	    ];
-	    text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
-	})
-	neovim
-	tree-sitter
-	clang
-	clang-tools
-	waybar
-	fastfetch
-	btop
-	spotify
-	ripgrep
-	swaybg
-	wl-clipboard
-	grim
-	slurp
-	wmenu
-	wget
-	tree
-	streambar
+		rofi
+		(writeShellApplication {
+			name = "ns";
+			runtimeInputs = with pkgs; [
+			fzf
+				nix-search-tv
+			];
+			text = builtins.readFile "${pkgs.nix-search-tv.src}/nixpkgs.sh";
+		})
+		neovim
+		tree-sitter
+		clang
+		clang-tools
+		waybar
+		fastfetch
+		btop
+		spotify
+		ripgrep
+		swaybg
+		wl-clipboard
+		grim
+		slurp
+		wget
+		tree
+		streambar
     ];
 }
 
