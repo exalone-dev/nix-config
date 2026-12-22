@@ -217,16 +217,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797807758,
-        "narHash": "sha256-NA7UoYk4hk+IUlqwzpdlFyfJw/TZlk5W7tLd7hfDX/0=",
+        "lastModified": 1797910919,
+        "narHash": "sha256-p5znzoBWm/5SbcE3lz7tO/PR1rAWKKdqJAACAVghqnI=",
         "ref": "refs/heads/main",
-        "rev": "40a728702a7667e49eee50de349ff11a11c5126e",
-        "revCount": 40,
+        "rev": "ad8c10f1ee6ef6864a8fc18fe8bf4e5710fdda11",
+        "revCount": 44,
         "type": "git",
         "url": "file:///home/exalone/Projects/streambar"
       },
       "original": {
-        "rev": "40a728702a7667e49eee50de349ff11a11c5126e",
+        "rev": "ad8c10f1ee6ef6864a8fc18fe8bf4e5710fdda11",
         "type": "git",
         "url": "file:///home/exalone/Projects/streambar"
       }
