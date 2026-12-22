@@ -202,7 +202,7 @@
 
         autostart_sh = ''
             streambar >/dev/null 2>&1 &
-            swaybg -i ~/Downloads/arcueid_moon.png >/dev/null 2>&1 &
+            swaybg -i ~/Downloads/ice.png >/dev/null 2>&1 &
         '';
         };
     };
