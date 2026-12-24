@@ -100,7 +100,7 @@
                 bind=SUPER+SHIFT,r,reload_config
 
                 bind=SUPER,space,spawn,rofi -show drun
-                bind=SUPER,Return,spawn,foot
+                bind=SUPER,t,spawn,foot
                 bind=SUPER,f,spawn,firefox
 
                 bind=SUPER,m,quit
@@ -129,8 +129,6 @@
 
                 bind=ALT,e,set_proportion,1.0
                 bind=ALT,x,switch_proportion_preset,
-
-                bind=SUPER,n,switch_layout
 
                 bind=SUPER,Left,viewtoleft,0
                 bind=CTRL,Left,viewtoleft_have_client,0
@@ -190,7 +188,7 @@
 
                 bind=SUPER,x,setlayout,scroller
                 bind=SUPER,v,setlayout,vertical_grid
-                bind=SUPER,t,setlayout,tile
+                bind=SUPER,n,setlayout,tile
                 bind=SUPER,c,setlayout,center_tile
                 bind=SUPER,d,setlayout,dwindle
 
