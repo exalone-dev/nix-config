@@ -99,7 +99,7 @@
 
                 bind=SUPER+SHIFT,r,reload_config
 
-                bind=SUPER,space,spawn,rofi -show drun
+                bind=SUPER,s,spawn,rofi -show drun
                 bind=SUPER,t,spawn,foot
                 bind=SUPER,f,spawn,firefox
 
