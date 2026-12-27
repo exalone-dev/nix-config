@@ -217,18 +217,18 @@
         ]
       },
       "locked": {
-        "lastModified": 1798223694,
-        "narHash": "sha256-JwgdVSJgkQiQMQdnui9GqNaDmDjzpWKazPj5ffk2jQU=",
-        "ref": "refs/heads/main",
-        "rev": "1dd11bfb5aa92d5943871ddc16854b31f5270c8d",
-        "revCount": 48,
-        "type": "git",
-        "url": "file:///home/exalone/Projects/streambar"
+        "lastModified": 1798318082,
+        "narHash": "sha256-bCwH5tLylCQhx9hL1tML256UDxRm/9NvG2jjOMzLQs0=",
+        "owner": "exalone-dev",
+        "repo": "streambar",
+        "rev": "9c7750120e382cb86dbf5e5e1a85448ee0c5c784",
+        "type": "github"
       },
       "original": {
-        "rev": "1dd11bfb5aa92d5943871ddc16854b31f5270c8d",
-        "type": "git",
-        "url": "file:///home/exalone/Projects/streambar"
+        "owner": "exalone-dev",
+        "ref": "v0.1.0",
+        "repo": "streambar",
+        "type": "github"
       }
     },
     "systems": {
