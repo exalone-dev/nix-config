@@ -176,7 +176,7 @@
                 bind=CTRL+ALT,Left,resizewin,-50,+0
                 bind=CTRL+ALT,Right,resizewin,+50,+0
 
-                mousebind=SUPER,btn_left,moveresize,curmove
+                mousebind=ALT,btn_left,moveresize,curmove
                 mousebind=NONE,btn_middle,togglemaximizescreen,0
                 mousebind=SUPER,btn_right,moveresize,curresize
 
