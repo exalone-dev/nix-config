@@ -26,6 +26,7 @@
     modules.mango.enable = true;
     modules.tmux.enable = true;
     modules.tmux-sessionizer.enable = true;
+	modules.rofi.enable = true;
     catppuccin.foot.enable = false;
     catppuccin.tmux.enable = false;
 
@@ -44,7 +45,6 @@
     };
 
     home.packages = with pkgs; [
-		rofi
 		(writeShellApplication {
 			name = "ns";
 			runtimeInputs = with pkgs; [
