@@ -55,7 +55,7 @@
                 animation_curve_focus=0.46,1.0,0.29,1
 
                 scroller_structs=20
-                scroller_default_proportion=0.8
+                scroller_default_proportion=1.0
                 scroller_focus_center=0
                 scroller_prefer_center=0
                 edge_scroller_pointer_focus=1
@@ -106,8 +106,8 @@
                 bind=SUPER,m,quit
                 bind=SUPER,q,killclient,
 
-                bind=SUPER,j,focusstack,prev
-                bind=SUPER,k,focusstack,next
+                bind=SUPER,j,focusdir,down
+                bind=SUPER,k,focusdir,up
                 bind=SUPER,h,focusdir,left
                 bind=SUPER,l,focusdir,right
 
@@ -187,7 +187,7 @@
 
 
                 bind=SUPER,x,setlayout,scroller
-                bind=SUPER,v,setlayout,vertical_grid
+                bind=SUPER,v,setlayout,vertical_scroller
                 bind=SUPER,n,setlayout,tile
                 bind=SUPER,c,setlayout,center_tile
                 bind=SUPER,d,setlayout,dwindle
