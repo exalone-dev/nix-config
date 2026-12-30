@@ -5,6 +5,13 @@
     home.username = "exalone";
     home.homeDirectory = "/home/exalone";
     home.stateVersion = "25.11";
+	home.pointerCursor = {
+		package = pkgs.bibata-cursors;
+		name = "Bibata-Modern-Classic";
+		size = 24;
+		gtk.enable = true;
+		x11.enable = true;
+	};
     catppuccin.enable = true;
     catppuccin.flavor = "mocha";
     programs.git = {
