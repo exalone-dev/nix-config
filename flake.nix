@@ -12,7 +12,7 @@
 	    inputs.nixpkgs.follows = "nixpkgs";
 	};
 	streambar = {
-	    url = "github:exalone-dev/streambar/v0.1.0";
+	    url = "github:exalone-dev/streambar/v0.1.1";
 	    inputs.nixpkgs.follows = "nixpkgs";
 	};
 	catppuccin.url = "github:catppuccin/nix";
