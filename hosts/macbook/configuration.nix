@@ -25,6 +25,11 @@
 	show-recents = false;
 	persistent-apps = [ ];
     };
+
+    system.keyboard = {
+	enableKeyMapping = true;
+	remapCapsLockToEscape = true;
+    };
 }
 
     
