@@ -42,6 +42,16 @@
 		    cmd-7 = "workspace 7";
 		    cmd-8 = "workspace 8";
 		    cmd-9 = "workspace 9";
+
+			alt-1 = "move-node-to-workspace --focus-follows-window 1";
+			alt-2 = "move-node-to-workspace --focus-follows-window 2";
+			alt-3 = "move-node-to-workspace --focus-follows-window 3";
+			alt-4 = "move-node-to-workspace --focus-follows-window 4";
+			alt-5 = "move-node-to-workspace --focus-follows-window 5";
+			alt-6 = "move-node-to-workspace --focus-follows-window 6";
+			alt-7 = "move-node-to-workspace --focus-follows-window 7";
+			alt-8 = "move-node-to-workspace --focus-follows-window 8";
+			alt-9 = "move-node-to-workspace --focus-follows-window 9";
 		};
 	    };
 	};
